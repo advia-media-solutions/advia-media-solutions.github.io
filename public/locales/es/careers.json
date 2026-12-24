@@ -41,6 +41,7 @@
   "form": {
     "titular": "Envíanos tu candidatura",
     "lede": "Te llevará unos 5 minutos. Solo el CV y las preguntas del puesto; nada de cartas de presentación.",
+    "ledeSinPreguntas": "Te llevará un par de minutos. Solo tus datos y el CV; nada de cartas de presentación.",
     "nombre": "Nombre y apellidos",
     "email": "Email",
     "telefono": "Teléfono",

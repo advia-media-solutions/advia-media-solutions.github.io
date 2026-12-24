@@ -29,6 +29,8 @@ function Datos({ ficha }) {
 
 export default function CareersFicha({ ficha, recaptchaSiteKey }) {
   const { t } = useTranslation("careers");
+  /* Las preguntas las pone cada oferta en Advia OS, y puede no tener ninguna. */
+  const lede = t(ficha.questions.length ? "form.lede" : "form.ledeSinPreguntas");
 
   return (
     <Pagina activo="nosotros">
@@ -61,7 +63,7 @@ export default function CareersFicha({ ficha, recaptchaSiteKey }) {
       </Section>
 
       <Section surface="inset" id="aplicar">
-        <Cabecera eyebrow={t("ficha.aplicar")} titular={t("form.titular")} lede={t("form.lede")} />
+        <Cabecera eyebrow={t("ficha.aplicar")} titular={t("form.titular")} lede={lede} />
         <div className="v4-mt-10">
           <Formulario
             slug={ficha.slug}

@@ -41,6 +41,7 @@
   "form": {
     "titular": "Send us your application",
     "lede": "It takes about 5 minutes. Just your CV and the questions for the role; no cover letters.",
+    "ledeSinPreguntas": "It takes a couple of minutes. Just your details and your CV; no cover letters.",
     "nombre": "Full name",
     "email": "Email",
     "telefono": "Phone",

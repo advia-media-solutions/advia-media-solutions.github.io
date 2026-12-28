@@ -50,7 +50,7 @@
     "cv": "CV (PDF, 5 MB max)",
     "cvAyuda": "Drag your CV here or click to choose it",
     "talentPool": "Keep my application for future openings for 24 months.",
-    "privacidad": "ADVIA MEDIA SOLUTIONS, S.L. will process your data to manage this hiring process. Only Advia's founders can access it. You can exercise your rights by writing to privacy@advia.tech. More information in the",
+    "privacidad": "ADVIA MEDIA SOLUTIONS, S.L. will process your data to manage this hiring process. Only people authorised by Advia can access it. You can exercise your rights by writing to privacy@advia.tech. More information in the",
     "privacidadEnlace": "privacy policy",
     "enviar": "Send application",
     "enviando": "Sending…",
@@ -86,7 +86,7 @@
     },
     "recaptcha": "Protected by reCAPTCHA: Google's <privacidad>Privacy Policy</privacidad> and <terminos>Terms of Service</terminos> apply.",
     "talentPoolEspontanea": "I agree that Advia may keep my application for 24 months to consider me for future positions.",
-    "privacidadEspontanea": "ADVIA MEDIA SOLUTIONS, S.L. will process your data, with your consent, to consider you in its hiring processes for 24 months. Only Advia's founders can access it. You can withdraw your consent and exercise your rights by writing to privacy@advia.tech. More information in the",
+    "privacidadEspontanea": "ADVIA MEDIA SOLUTIONS, S.L. will process your data, with your consent, to consider you in its hiring processes for 24 months. Only people authorised by Advia can access it. You can withdraw your consent and exercise your rights by writing to privacy@advia.tech. More information in the",
     "okEspontanea": {
       "titulo": "Received",
       "texto": "We'll keep your application for 24 months and write to you at {{email}} if a position that fits you opens."

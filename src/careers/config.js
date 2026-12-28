@@ -14,4 +14,4 @@ export const CAREERS_PUBLISHED = true;
  * guarda con cada candidatura: si el texto cambia, cambia también esta
  * versión.
  */
-export const VERSION_AVISO_PRIVACIDAD = "candidatos-2026-09";
+export const VERSION_AVISO_PRIVACIDAD = "candidatos-2026-12";

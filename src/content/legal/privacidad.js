@@ -17,7 +17,7 @@ export const ES = `**Responsable del tratamiento:** ADVIA MEDIA SOLUTIONS, S.L.
 
 **Contacto para privacidad y ejercicio de derechos:** [privacy@advia.tech](mailto:privacy@advia.tech)
 
-**Última actualización:** 2026-09-28 · **Versión:** 2.2
+**Última actualización:** 2026-12-28 · **Versión:** 2.3
 
 ## 1. Introducción
 
@@ -270,7 +270,7 @@ Esta sección se dirige a las personas que envían su candidatura a una posició
 
 **Base legal:** la aplicación, a petición suya, de medidas precontractuales (Art. 6.1.b RGPD): enviar la candidatura es pedirnos que la valoremos para un posible contrato. Si marca la casilla «Guardad mi candidatura para futuros procesos», conservarla para otras posiciones se basa en su consentimiento (Art. 6.1.a RGPD), que puede retirar en cualquier momento sin que afecte a la licitud del tratamiento anterior. Enviar su CV sin una posición concreta se basa siempre en su consentimiento, que da al marcar la casilla del formulario.
 
-**Quién accede y dónde se guardan:** el CV y las respuestas se guardan en una unidad compartida de Google Drive a la que solo tienen acceso los fundadores de Advia. En nuestra herramienta interna de gestión (Advia OS) guardamos solo su nombre, su email, la fase del proceso en que está su candidatura y el enlace a su carpeta. Google LLC presta estos servicios como encargado del tratamiento de Advia (Google Workspace y Google Cloud).
+**Quién accede y dónde se guardan:** el CV y las respuestas se guardan en una unidad compartida de Google Drive a la que solo tienen acceso los fundadores de Advia. En nuestra herramienta interna de gestión (Advia OS) guardamos solo su nombre, su email, su perfil de LinkedIn, la fase del proceso en que está su candidatura y el enlace a su carpeta. Google LLC presta estos servicios como encargado del tratamiento de Advia (Google Workspace y Google Cloud).
 
 **Protección contra spam:** el formulario usa Google reCAPTCHA para distinguir personas de programas automáticos. reCAPTCHA recoge datos técnicos del navegador y del dispositivo y los trata conforme a la [Política de privacidad](https://policies.google.com/privacy) y las [Condiciones del servicio](https://policies.google.com/terms) de Google. Su resultado solo sirve para aceptar o rechazar el envío: nunca se usa para valorar a un candidato.
 
@@ -299,7 +299,7 @@ export const EN = `**Data controller:** ADVIA MEDIA SOLUTIONS, S.L.
 
 **Privacy contact and rights exercise:** [privacy@advia.tech](mailto:privacy@advia.tech)
 
-**Last update:** 2026-09-28 · **Version:** 2.2
+**Last update:** 2026-12-28 · **Version:** 2.3
 
 ## 1. Introduction
 
@@ -552,7 +552,7 @@ This section is addressed to people who apply for a position published at [advia
 
 **Legal basis:** taking steps at your request prior to entering into a contract (Art. 6.1.b GDPR): sending your application is asking us to assess it for a possible contract. If you tick the box "Keep my application for future openings", keeping it for other positions is based on your consent (Art. 6.1.a GDPR), which you can withdraw at any time without affecting the lawfulness of prior processing. Sending your CV without a specific position is always based on your consent, which you give by ticking the box in the form.
 
-**Who has access and where it is stored:** your CV and answers are stored in a Google Drive shared drive that only Advia's founders can access. In our internal management tool (Advia OS) we only keep your name, your email, the stage your application is at and the link to your folder. Google LLC provides these services as Advia's processor (Google Workspace and Google Cloud).
+**Who has access and where it is stored:** your CV and answers are stored in a Google Drive shared drive that only Advia's founders can access. In our internal management tool (Advia OS) we only keep your name, your email, your LinkedIn profile, the stage your application is at and the link to your folder. Google LLC provides these services as Advia's processor (Google Workspace and Google Cloud).
 
 **Spam protection:** the form uses Google reCAPTCHA to tell people apart from automated programs. reCAPTCHA collects technical browser and device data and processes it under Google's [Privacy Policy](https://policies.google.com/privacy) and [Terms of Service](https://policies.google.com/terms). Its result is only used to accept or reject the submission: it is never used to assess a candidate.
 

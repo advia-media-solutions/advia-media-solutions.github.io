@@ -26,7 +26,8 @@ import {
  * 2. La posición sigue abierta en Advia OS (si es a una oferta) y el
  *    formulario es válido.
  * 3. Carpeta en Drive con cv.pdf y respuestas.md.
- * 4. Registro en Advia OS con el enlace a la carpeta; ante 5xx o red se
+ * 4. Registro en Advia OS con el LinkedIn y el enlace a la carpeta (el
+ *    teléfono y las respuestas se quedan en Drive); ante 5xx o red se
  *    reintenta con la MISMA carpeta. Si Advia OS la rechaza (400/404/409), la
  *    carpeta va a la papelera.
  *
@@ -136,6 +137,7 @@ async function procesar(req, res, ip) {
     estado = await registrarConReintentos(destino.registrar, {
       fullName: datos.fullName,
       email: datos.email,
+      linkedinUrl: datos.linkedin,
       driveFolderUrl: urlCarpeta(carpeta),
       talentPoolConsent: datos.talentPool,
       /* Advia OS confirma la candidatura por correo en este idioma. */

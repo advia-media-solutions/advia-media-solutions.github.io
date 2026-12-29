@@ -28,6 +28,25 @@ const EPIGRAFES = {
 };
 
 /**
+ * Un ancla fija, además de la derivada, para el epígrafe que enlaza un tercero:
+ * ese enlace no puede depender del número ni del idioma del título.
+ */
+function conAnclaFija({ epigrafe, ancla }) {
+  return {
+    ...EPIGRAFES,
+    h2: ({ children }) => {
+      const id = anclaDe(children);
+      return (
+        <h2 id={id}>
+          {id === epigrafe ? <span id={ancla} /> : null}
+          {children}
+        </h2>
+      );
+    },
+  };
+}
+
+/**
  * Los documentos del sitio: aviso legal, cookies, privacidad y exclusión.
  *
  * Todos tienen la misma forma —un hero que los nombra y un cuerpo largo— así
@@ -61,7 +80,10 @@ export default function DocumentoLegal({
           <div className="v4-doc" id={bloque.id} key={bloque.id}>
             {bloque.titulo ? <h2 className="v4-subheading">{bloque.titulo}</h2> : null}
             <div className="v4-prosa">
-              <ReactMarkdown remarkPlugins={[remarkGfm]} components={EPIGRAFES}>
+              <ReactMarkdown
+                remarkPlugins={[remarkGfm]}
+                components={bloque.anclaFija ? conAnclaFija(bloque.anclaFija) : EPIGRAFES}
+              >
                 {bloque.md}
               </ReactMarkdown>
             </div>

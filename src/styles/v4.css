@@ -3815,6 +3815,9 @@
 .v4-doc + .v4-doc { margin-top: var(--space-20); padding-top: var(--space-16); border-top: 1px solid var(--v4-line); }
 /* El ancla cae bajo el nav fijo si no se le reserva el hueco. */
 .v4-doc[id] { scroll-margin-top: 96px; }
+/* Los epígrafes piden más: la entrada de la sección sube el texto unos 28px
+   después del salto. */
+.v4-doc .v4-prosa [id] { scroll-margin-top: 128px; }
 .v4-doc > .v4-subheading + .v4-prosa { margin-top: var(--space-8); }
 /* Las tablas de un documento (las cookies, los plazos) necesitan respirar más
    que las del blog: son cuatro columnas de texto, no dos cifras. */

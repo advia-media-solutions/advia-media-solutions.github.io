@@ -1,8 +1,14 @@
 const BASE_URL = "https://cms.advia.tech/api";
 const TIEMPO_MAXIMO_MS = 5000;
+const PAUSA_REINTENTO_MS = 300;
 /* Cada cuánto se regeneran las páginas del blog servidas desde caché (ISR):
    un artículo publicado o editado en el CMS tarda como mucho esto en verse. */
 export const REFRESCO_BLOG_S = 300;
+
+/* Fallos que pueden ser pasajeros: el límite de tiempo, la red (fetch lanza un
+   TypeError) y los 5xx. Un 4xx daría lo mismo la segunda vez. */
+const esPasajero = (error) =>
+  error.name === "TimeoutError" || error.name === "TypeError" || error.status >= 500;
 
 class BlogApiService {
   async getArticles(pageSize = 7, page = 1) {
@@ -93,14 +99,28 @@ class BlogApiService {
     );
   }
 
+  /* Un segundo intento si el fallo puede ser pasajero. Si también falla, el
+     error sale: así ISR sigue sirviendo la última versión buena de la página. */
   async fetchData(endpoint) {
+    try {
+      return await this.pide(endpoint);
+    } catch (error) {
+      if (!esPasajero(error)) throw error;
+    }
+    await new Promise((resolve) => setTimeout(resolve, PAUSA_REINTENTO_MS));
+    return this.pide(endpoint);
+  }
+
+  async pide(endpoint) {
     /* Sin límite, un CMS colgado deja colgada la página que lo espera. */
     const response = await fetch(`${BASE_URL}${endpoint}`, {
       signal: AbortSignal.timeout(TIEMPO_MAXIMO_MS),
     });
 
     if (!response.ok) {
-      throw new Error(`Error fetching ${endpoint}: ${response.statusText}`);
+      const error = new Error(`Error fetching ${endpoint}: ${response.statusText}`);
+      error.status = response.status;
+      throw error;
     }
 
     return response.json();

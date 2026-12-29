@@ -16,13 +16,24 @@
       "domains": ["*.advia.tech"],
       "purposes": [],
       "optOut": true,
-      "description": "Records that this browser has opted out of ad event tracking. Its entire contents are the value 1 and it carries no identifier. Set only at the user's request via https://advia.tech/opt-out."
+      "description": "Records that this browser has opted out. The ad server then records no ad events for it, and the supply-side platform (Prebid Server) sends no personal data to demand partners and does no cookie sync. Its entire contents are the value 1 and it carries no identifier. Set only at the user's request via https://advia.tech/opt-out."
+    },
+    {
+      "identifier": "uids",
+      "type": "cookie",
+      "maxAgeSeconds": 7776000,
+      "cookieRefresh": true,
+      "domains": ["ssp.advia.tech"],
+      "purposes": [1, 2, 4, 7],
+      "description": "Prebid Server user-sync cookie. Stores the user IDs that demand partners return during cookie sync so they can be sent in bid requests. Written only when the TC String gives Advia consent for Purpose 1: Prebid Server checks it before answering cookie sync and setuid."
     }
   ],
   "domains": [
     { "domain": "cdn.advia.tech", "use": "Creative assets" },
     { "domain": "events.advia.tech", "use": "Event tracking" },
     { "domain": "a.advia.tech", "use": "Ad serving" },
-    { "domain": "d.advia.tech", "use": "Ad serving" }
+    { "domain": "d.advia.tech", "use": "Ad serving" },
+    { "domain": "ibv.advia.tech", "use": "Ad serving" },
+    { "domain": "ssp.advia.tech", "use": "Prebid Server auction and user sync" }
   ]
 }

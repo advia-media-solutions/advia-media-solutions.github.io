@@ -47,13 +47,13 @@ function Estado({ optedOut, upstreamError }) {
       <div className="v4-optout__par">
         <p className="v4-body">
           {optedOut
-            ? "Este navegador tiene la cookie advia_optout. Advia no registra sus eventos publicitarios."
-            : "Este navegador no tiene la cookie advia_optout. Advia puede registrar sus eventos publicitarios."}
+            ? "Este navegador tiene la cookie advia_optout. Cuando nos la envía, el ad server de Advia no registra sus eventos y la SSP pide anuncios sin datos personales. Si su navegador bloquea las cookies de terceros, no nos llega desde otras webs."
+            : "Este navegador no tiene la cookie advia_optout. Se aplican las elecciones que haya hecho en la ventana de consentimiento de cada web."}
         </p>
         <p className="v4-optout__en" lang="en">
           {optedOut
-            ? "This browser has the advia_optout cookie. Advia records none of your ad events."
-            : "This browser has no advia_optout cookie. Advia may record your ad events."}
+            ? "This browser has the advia_optout cookie. When it sends it to us, Advia's ad server records none of its events and the SSP requests ads without personal data. If your browser blocks third-party cookies, we do not receive it from other websites."
+            : "This browser has no advia_optout cookie. The choices you made in each website's consent window apply."}
         </p>
       </div>
 

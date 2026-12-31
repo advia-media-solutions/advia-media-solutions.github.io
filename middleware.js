@@ -76,6 +76,12 @@ function urlDePagina(request) {
   return url.toString();
 }
 
+/**
+ * Las páginas por clave (pages/p) no se miden: la medición manda la URL, y ahí
+ * la URL es la llave de la página.
+ */
+const RUTA_POR_CLAVE = /^(?:\/[a-z]{2})?\/p\//i;
+
 export function middleware(request) {
   const aHostCanonico = redireccionHost(request);
   if (aHostCanonico) return aHostCanonico;
@@ -93,7 +99,7 @@ export function middleware(request) {
   // whole call is suppressed, so opting out cannot itself become a signal.
   const optedOut = request.cookies.get('advia_optout')?.value === '1';
 
-  if (!optedOut) {
+  if (!optedOut && !RUTA_POR_CLAVE.test(new URL(requestedUrl).pathname)) {
     // Fire-and-forget synthetic tracking call
     fetch(TRACKING_URL, {
       headers: {
